@@ -28,7 +28,10 @@ function Projects() {
             }`}
           >
             <div className="mb-5 flex flex-wrap items-end justify-between gap-3">
-              <h3 className="text-2xl font-semibold">{project.title}</h3>
+              <div className="space-y-1">
+                <h3 className="text-2xl font-semibold">{project.title}</h3>
+                <p className="max-w-xl text-sm text-ink/75">{project.summary}</p>
+              </div>
               <span className="text-sm text-ink/60">{project.period}</span>
             </div>
             <div className="grid gap-4 md:grid-cols-3">
@@ -47,6 +50,26 @@ function Projects() {
                   {item}
                 </span>
               ))}
+            </div>
+            <div className="mt-5 flex flex-wrap gap-3">
+              <a
+                href={project.github}
+                target="_blank"
+                rel="noreferrer"
+                className="rounded-full border border-ink/25 px-4 py-1.5 text-sm font-medium transition hover:-translate-y-0.5 hover:border-ink/50 hover:bg-ink/5"
+              >
+                GitHub
+              </a>
+              {project.live ? (
+                <a
+                  href={project.live}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="rounded-full border border-pine/30 bg-pine/10 px-4 py-1.5 text-sm font-medium text-pine transition hover:-translate-y-0.5 hover:bg-pine/20"
+                >
+                  Live
+                </a>
+              ) : null}
             </div>
           </motion.article>
         ))}
