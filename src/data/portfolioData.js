@@ -11,7 +11,7 @@ export const projectData = [
     tech: ['React', 'Convex', 'Inngest', 'Authentication'],
     layout: 'wide',
     github: 'https://github.com/Nibhi16/SmartSplit',
-    live: 'https://smart-split-zm2f.vercel.app',
+    live: 'https://smart-split-zm2f.vercel.app/',
   },
   {
     title: 'Federated Learning for Heart-Disease Prediction',
@@ -38,6 +38,8 @@ export const projectData = [
     tech: ['Python', 'Apache Kafka', 'Scikit-learn', 'Pandas'],
     layout: 'wide',
     github: 'https://github.com/Nibhi16/demand-forecasting-system',
+    live: 'https://demand-forecasting-system-xkfwyws6pker6laf6ji8zh.streamlit.app/',
+    apiDocs: 'https://demand-api-bsbz.onrender.com/docs',
   },
 ]
 

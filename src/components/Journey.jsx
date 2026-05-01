@@ -3,17 +3,19 @@ import SectionLabel from './SectionLabel'
 
 function Journey() {
   return (
-    <section id="journey" className="grid gap-6 md:grid-cols-[1fr_1.1fr]">
+    <motion.section
+      id="journey"
+      className="grid gap-6 md:grid-cols-[1fr_1.1fr]"
+      initial={{ opacity: 0, y: 40 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true }}
+      transition={{ duration: 0.6 }}
+    >
       <div>
         <SectionLabel>Experience</SectionLabel>
         <h2 className="text-3xl font-bold sm:text-4xl">Currently building, constantly learning</h2>
       </div>
-      <motion.div
-        initial={{ opacity: 0, y: 20 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true, amount: 0.2 }}
-        className="space-y-4 rounded-2xl border border-ink/15 bg-white/70 p-6"
-      >
+      <div className="space-y-4 rounded-2xl border border-ink/15 bg-white/70 p-6">
         <p className="text-ink/80">
           I am still early in my professional journey, so most of my experience comes from building and
           shipping serious coursework and independent projects.
@@ -29,8 +31,8 @@ function Journey() {
           </p>
           <p className="text-sm text-ink/70">Expected Jan 2027 · GPA 8.03/10</p>
         </div>
-      </motion.div>
-    </section>
+      </div>
+    </motion.section>
   )
 }
 

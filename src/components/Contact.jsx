@@ -3,13 +3,15 @@ import SectionLabel from './SectionLabel'
 
 function Contact() {
   return (
-    <section id="contact" className="pb-10">
-      <motion.div
-        initial={{ opacity: 0, y: 20 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true, amount: 0.2 }}
-        className="rounded-3xl border border-ink/20 bg-ink p-8 text-mist md:p-10"
-      >
+    <motion.section
+      id="contact"
+      className="pb-10"
+      initial={{ opacity: 0, y: 40 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true }}
+      transition={{ duration: 0.6 }}
+    >
+      <div className="rounded-3xl border border-ink/20 bg-ink p-8 text-mist md:p-10">
         <SectionLabel className="border-mist/30 text-mist/80">Contact</SectionLabel>
         <h2 className="max-w-2xl text-3xl font-bold leading-tight sm:text-4xl">
           If you are building something useful, I would love to hear about it.
@@ -32,9 +34,24 @@ function Contact() {
           >
             LinkedIn
           </a>
+          <a
+            href="/resume.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="rounded-full border border-mist/30 px-4 py-2 text-sm transition hover:bg-mist hover:text-ink"
+          >
+            Resume ↗
+          </a>
+          <a
+            href="/resume.pdf"
+            download="Nibhi_Garg_Resume.pdf"
+            className="rounded-full border border-mist/30 px-4 py-2 text-sm transition hover:bg-mist hover:text-ink"
+          >
+            Download ↓
+          </a>
         </div>
-      </motion.div>
-    </section>
+      </div>
+    </motion.section>
   )
 }
 
